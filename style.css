@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial; }
+body { background: #fff8f0; }
+header { background: #ff8c42; color: white; text-align: center; padding: 30px; }
+main { padding: 20px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+.card { background: white; border-radius: 12px; padding: 16px; width: 170px; text-align: center; box-shadow: 0 3px 8px #0002; }
+.foto { width: 100%; height: 120px; background: #ffe0cc; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 44px; margin-bottom: 10px; }
+button { margin-top: 8px; padding: 8px 14px; background: #ff8c42; color: white; border: none; border-radius: 8px; }
