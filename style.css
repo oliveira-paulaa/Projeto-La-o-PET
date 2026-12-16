@@ -1,7 +1,176 @@
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial; }
-body { background: #fff8f0; }
-header { background: #ff8c42; color: white; text-align: center; padding: 30px; }
-main { padding: 20px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
-.card { background: white; border-radius: 12px; padding: 16px; width: 170px; text-align: center; box-shadow: 0 3px 8px #0002; }
-.foto { width: 100%; height: 120px; background: #ffe0cc; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 44px; margin-bottom: 10px; }
-button { margin-top: 8px; padding: 8px 14px; background: #ff8c42; color: white; border: none; border-radius: 8px; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f0;
+}
+
+.tela {
+    display: none;
+}
+
+.tela.ativa {
+    display: block;
+}
+
+/* TELA DE LOGIN / CADASTRO */
+.caixa-login {
+    background: white;
+    width: 350px;
+    margin: 80px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.caixa-login h1 {
+    color: #ff7f3f;
+    margin-bottom: 10px;
+}
+
+.caixa-login h2 {
+    color: #ff7f3f;
+    margin-bottom: 20px;
+}
+
+.caixa-login p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.caixa-login input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+button {
+    background: #ff7f3f;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+button:hover {
+    background: #e86a2c;
+}
+
+.secundario {
+    background: white;
+    color: #ff7f3f;
+    border: 2px solid #ff7f3f;
+}
+
+.voltar {
+    background: #999;
+}
+
+/* HEADER */
+header {
+    background: #ff7f3f;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+/* BANNER */
+.banner {
+    background: #fff1e6;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.banner h2 {
+    color: #333;
+    font-size: 30px;
+}
+
+/* CARTOES DOS PETS */
+.pets-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.cartao {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    padding: 35px 25px;
+    width: 260px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-8px);
+}
+
+.foto {
+    font-size: 80px;
+    margin-bottom: 15px;
+}
+
+.cartao h3 {
+    color: #ff7f3f;
+    margin-bottom: 8px;
+}
+
+.cartao p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* FORMULARIO PUBLICAR */
+.caixa-form {
+    background: white;
+    width: 450px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.caixa-form h2 {
+    color: #ff7f3f;
+    margin-bottom: 25px;
+}
+
+.caixa-form input,
+.caixa-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.caixa-form textarea {
+    height: 100px;
+}
